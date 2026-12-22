@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Motor Archive — каталог автомобилей</title>
+</head>
+<body>
+  <noscript>Для работы каталога включите JavaScript.</noscript>
+  <div id="root">Загрузка приложения...</div>
+  <script>
+    window.addEventListener("error", function(event) {
+      var root = document.getElementById("root");
+      if (root && root.textContent === "Загрузка приложения...") {
+        root.textContent = "Не удалось запустить приложение. Обновите страницу через Ctrl+F5. Ошибка: " + (event.message || "не удалось загрузить JavaScript");
+      }
+    }, true);
+  </script>
+</body>
+</html>

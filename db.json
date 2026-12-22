@@ -1,0 +1,10 @@
+{
+  "products": [
+    {"id":"1","title":"Porsche 911","price":125000,"category":"Спорткары","inStock":true,"rating":4.9,"image":"https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85","description":"Легендарное купе с узнаваемым силуэтом и оппозитным двигателем. Отличный выбор для любителей динамичной езды."},
+    {"id":"2","title":"BMW M4","price":89000,"category":"Спорткары","inStock":true,"rating":4.7,"image":"https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=85","description":"Спортивное купе с выразительным дизайном и точной управляемостью."},
+    {"id":"3","title":"Mercedes-Benz G-Class","price":145000,"category":"Внедорожники","inStock":false,"rating":4.8,"image":"https://images.unsplash.com/photo-1520031441872-265e4ff70366?auto=format&fit=crop&w=1200&q=85","description":"Рамный внедорожник с узнаваемым угловатым кузовом и премиальным салоном."},
+    {"id":"4","title":"Audi A6","price":62000,"category":"Седаны","inStock":true,"rating":4.5,"image":"https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=85","description":"Комфортный бизнес-седан с лаконичным интерьером и современными технологиями."},
+    {"id":"5","title":"Tesla Model S","price":79000,"category":"Седаны","inStock":true,"rating":4.6,"image":"https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1200&q=85","description":"Электрический седан с минималистичным интерьером и быстрым разгоном."},
+    {"id":"6","title":"Land Rover Defender","price":98000,"category":"Внедорожники","inStock":true,"rating":4.7,"image":"https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&q=85","description":"Внедорожник для путешествий с просторным салоном и практичным кузовом."}
+  ]
+}
